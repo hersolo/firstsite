@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NORDE — Modern Essentials</title>
+  <meta name="description" content="NORDE — considered clothing for everyday life." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Announcement bar -->
+  <div class="announce">
+    <p>Free shipping on orders over $150<span class="announce-extra"> &nbsp;·&nbsp; Free 30-day returns</span></p>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">NORDE</a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#products">Shop</a>
+        <a href="#products" data-jump="outerwear">Collections</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="cart-btn" aria-label="Open cart, 0 items" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7z" />
+            <path d="M9 7a3 3 0 0 1 6 0" />
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <img
+        class="hero-img"
+        src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=2400&q=80"
+        srcset="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=75 900w,
+                https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80 1600w,
+                https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=2400&q=80 2400w"
+        sizes="100vw"
+        alt="Clothing store interior with racks of jackets and shirts"
+        fetchpriority="high"
+      />
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Autumn / Winter 2026 Collection</p>
+        <h1>Our First<br />Claude Site.</h1>
+        <p class="hero-sub">Heavyweight tees, honest denim and outerwear built to outlast the season. New pieces just landed.</p>
+        <div class="hero-ctas">
+          <a href="#products" class="btn btn-light">Shop New Arrivals</a>
+          <a href="#products" class="btn btn-ghost" data-jump="outerwear">Shop Outerwear</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow eyebrow-dark">Just In</p>
+            <h2>New Arrivals</h2>
+          </div>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter products by category">
+          <button class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="tops" aria-pressed="false">Tops</button>
+          <button class="filter-btn" data-filter="outerwear" aria-pressed="false">Outerwear</button>
+          <button class="filter-btn" data-filter="bottoms" aria-pressed="false">Bottoms</button>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Cards rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand story -->
+    <section class="story" id="about">
+      <div class="container story-inner">
+        <div class="story-media">
+          <img
+            src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1200&q=80"
+            alt="Rails of neutral-toned coats and knitwear"
+            loading="lazy"
+          />
+          <span class="story-badge">Est. 2026</span>
+        </div>
+        <div class="story-text">
+          <p class="eyebrow eyebrow-dark">Our Story</p>
+          <h2>Made to outlast the season.</h2>
+          <p>
+            NORDE started with a simple question: why do the clothes we love most
+            wear out the fastest? We answer it with heavier fabrics, cleaner
+            patterns, and fewer, better pieces, produced in small runs with
+            partners we know by name.
+          </p>
+          <p>
+            No logos shouting for attention. No trend cycles. Just a quiet
+            wardrobe that works every day.
+          </p>
+          <ul class="story-points">
+            <li><strong>320gsm</strong><span>Heavyweight cotton</span></li>
+            <li><strong>Small batch</strong><span>Limited runs</span></li>
+            <li><strong>30 days</strong><span>Free returns</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="brand">NORDE</a>
+        <p>Considered clothing for everyday life.</p>
+      </div>
+
+      <form class="newsletter" id="newsletter-form" novalidate>
+        <label for="newsletter-email">Join the list for early access to new drops.</label>
+        <div class="newsletter-row">
+          <input type="email" id="newsletter-email" placeholder="Email address" required autocomplete="email" />
+          <button type="submit" class="btn btn-dark">Subscribe</button>
+        </div>
+        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> NORDE. All rights reserved. Photos via Unsplash.</p>
+      <nav aria-label="Footer">
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="drawer-head">
+      <h2 id="cart-title">Your Cart <span id="drawer-count"></span></h2>
+      <button class="icon-btn" id="cart-close" aria-label="Close cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+    </div>
+
+    <div class="ship-progress" id="ship-progress">
+      <p id="ship-msg"></p>
+      <div class="ship-bar"><span id="ship-fill"></span></div>
+    </div>
+
+    <ul class="cart-items" id="cart-items"></ul>
+
+    <div class="cart-empty" id="cart-empty">
+      <p>Your cart is empty.</p>
+      <button class="btn btn-dark" id="cart-continue">Start Shopping</button>
+    </div>
+
+    <div class="drawer-foot" id="drawer-foot">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">$0</strong>
+      </div>
+      <p class="drawer-note">Shipping and taxes calculated at checkout.</p>
+      <button class="btn btn-dark btn-block" id="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
